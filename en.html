@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d6b5f">
+<title>Eslam Elashry | Excel cleanup and reporting for small businesses</title>
+<meta name="description" content="I clean up your Excel files and build the reports and dashboards you read every week. Three fixed packages: $120, $280 and $480, priced before we start.">
+<meta property="og:title" content="Your Excel reports, ready without the spreadsheet grind">
+<meta property="og:description" content="Excel cleanup, recurring reports and dashboards for small businesses. Fixed price, fixed delivery date.">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="ar" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<style>
+  :root{
+    --ink:#14231f;
+    --ink-2:#46574f;
+    --bg:#faf8f3;
+    --card:#ffffff;
+    --accent:#0d6b5f;
+    --accent-ink:#0a4f46;
+    --accent-soft:#e7f1ee;
+    --line:#e2dccf;
+    --gold:#a8762a;
+    --radius:16px;
+    --max:1060px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.8;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3{line-height:1.35;margin:0;font-weight:800}
+  p{margin:0 0 12px}
+  a{color:var(--accent-ink)}
+  .wrap{max-width:var(--max);margin-inline:auto;padding-inline:20px}
+  .topbar{border-bottom:1px solid var(--line);background:rgba(250,248,243,.92)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;text-decoration:none;color:var(--ink)}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  .topbar .tiny{font-size:14px;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+
+  .hero{padding-block:clamp(28px,7vw,64px) clamp(20px,5vw,40px)}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+  .hero-card{display:none}
+  @media (min-width:900px){
+    .hero-grid{grid-template-columns:1.1fr .9fr;gap:44px}
+    .hero-card{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 24px 60px -46px rgba(20,35,31,.9)}
+    .hero-card .hc-title{font-size:13.5px;font-weight:700;color:var(--gold);letter-spacing:.4px;margin-bottom:12px}
+    .hero-card ul{list-style:none;margin:0 0 14px;padding:0}
+    .hero-card li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-block:11px;border-bottom:1px dashed var(--line);font-size:15.5px}
+    .hero-card li:last-child{border-bottom:0}
+    .hero-card li b{font-size:19px;color:var(--accent-ink);white-space:nowrap}
+    .hero-card li i{font-style:normal;font-size:13.5px;color:var(--ink-2);display:block}
+    .hero-card .hc-link{font-size:14.5px;font-weight:700;color:var(--accent-ink);text-decoration:none}
+  }
+  .eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:6px 14px;margin-bottom:18px}
+  h1{font-size:clamp(30px,7.2vw,54px);letter-spacing:-.2px;margin-bottom:16px}
+  .lede{font-size:clamp(17px,4.2vw,21px);color:var(--ink-2);max-width:44ch;margin-bottom:26px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;border:1px solid transparent;transition:transform .12s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-ghost{background:#fff;color:var(--accent-ink);border-color:var(--line)}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14.5px;color:var(--ink-2);padding:0;margin:0;list-style:none}
+  .trust li{position:relative;padding-inline-start:20px}
+  .trust li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--gold)}
+
+  section{padding-block:clamp(26px,6vw,46px)}
+  .section-head{margin-bottom:22px}
+  .kicker{font-size:13.5px;font-weight:700;color:var(--gold);letter-spacing:.4px;margin-bottom:6px}
+  h2{font-size:clamp(23px,5.4vw,32px);margin-bottom:10px}
+  .section-head p{color:var(--ink-2);max-width:52ch;margin:0}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:18px 0 0;list-style:none}
+  .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--ink)}
+
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .problem{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .problem .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:var(--accent-soft);color:var(--accent-ink);font-weight:800;font-size:15px;margin-bottom:12px}
+  .problem p{margin:0;font-size:16px;color:var(--ink)}
+
+  .pkgs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));align-items:stretch}
+  .pkg{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+  .pkg--start{border-color:var(--accent);box-shadow:0 18px 40px -30px rgba(13,107,95,.9)}
+  .pkg .tag{font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:4px 12px;align-self:flex-start;margin-bottom:12px}
+  .pkg h3{font-size:20px;margin-bottom:6px}
+  .pkg .price{display:flex;align-items:baseline;gap:8px;font-weight:800;color:var(--accent-ink);line-height:1.2;margin:6px 0 2px}
+  .pkg .price .num{font-size:36px}
+  .pkg .price .cur{font-size:15px;font-weight:700;color:var(--ink-2)}
+  .pkg .days{font-size:14.5px;color:var(--ink-2);margin-bottom:14px}
+  .pkg ul{list-style:none;padding:0;margin:0 0 16px}
+  .pkg li{position:relative;padding-inline-start:22px;margin-bottom:9px;font-size:15.5px;color:var(--ink)}
+  .pkg li::before{content:"";position:absolute;inset-inline-start:4px;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .pkg .for{margin-top:auto;font-size:14.5px;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:14px;margin-bottom:14px}
+  .pkg .btn{width:100%}
+  .excluded{margin-top:18px;background:#fffdf7;border:1px solid #efe4c8;border-radius:var(--radius);padding:16px 18px;font-size:15px;color:#5c4a20}
+
+  .steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
+  .steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 18px 18px;display:flex;gap:14px;align-items:flex-start}
+  .steps li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+  .steps p{margin:0}
+
+  .guarantee{background:var(--accent-soft);border:1px solid #cfe3dd;border-radius:18px;padding:22px}
+  .guarantee h3{margin-bottom:8px;font-size:19px}
+  .guarantee p{margin:0;color:var(--ink)}
+
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer;font-size:16.5px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;font-weight:800;color:var(--accent)}
+  details[open] summary::after{content:"–"}
+  details p{margin:10px 0 0;color:var(--ink-2);font-size:15.5px}
+
+  .contact{background:var(--ink);color:#fff;border-radius:22px;padding:clamp(22px,5vw,34px)}
+  .contact h2{color:#fff;margin-bottom:8px}
+  .contact p{color:#cfdad6}
+  .contact .lines{display:grid;gap:12px;margin-top:18px}
+  .contact a.big{display:flex;flex-direction:column;align-items:flex-start;gap:3px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 18px;color:#fff;text-decoration:none;font-weight:800}
+  .contact a.big span.label{font-size:13.5px;font-weight:600;color:#b9c8c3}
+  .contact a.big span.value{direction:ltr;font-size:clamp(17px,4.6vw,21px);overflow-wrap:anywhere}
+  .contact .meta{margin-top:16px;font-size:14.5px;color:#b9c8c3;display:flex;flex-wrap:wrap;gap:6px 18px}
+
+  footer{border-top:1px solid var(--line);margin-top:36px;padding-block:22px 130px;font-size:13.5px;color:var(--ink-2)}
+  footer p{margin:0 0 6px}
+
+  .mobilebar{display:none}
+  @media (max-width:720px){
+    body{padding-bottom:0}
+    .mobilebar{display:flex;position:fixed;inset-inline:0;bottom:0;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);z-index:30}
+    .mobilebar .btn{flex:1;padding:13px 10px;font-size:15.5px}
+    footer{padding-bottom:110px}
+    .steps li{flex-direction:row}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+  .nav{display:flex;align-items:center;gap:14px}
+  .lang{font-size:14px;font-weight:700;color:var(--accent-ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:#fff}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span> Eslam Elashry</a>
+    <div class="nav">
+      <a class="tiny" href="#contact">Contact</a>
+      <a class="lang" href="index.html" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+     <div class="hero-copy">
+      <span class="eyebrow">For small businesses &middot; Remote</span>
+      <h1>Your Excel reports, ready without the spreadsheet grind.</h1>
+      <p class="lede">I clean up your company's files and build the reports and dashboards you follow the business with every week, so nobody has to sit and dig through sheets.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/201285720368?text=Hello%20Eslam%2C%20I%20saw%20the%20page%20and%20I%27d%20like%20to%20know%20which%20package%20fits%20my%20files.">Message me on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:islamelashry2001@gmail.com?subject=Question%20about%20your%20reporting%20service">Send an email</a>
+      </div>
+      <ul class="trust">
+        <li>Price agreed before we start</li>
+        <li>Delivered on the date</li>
+        <li>Two free revisions</li>
+      </ul>
+     </div>
+     <aside class="hero-card">
+       <div class="hc-title">Packages</div>
+       <ul>
+         <li><span>Clean file + report<i>3-day delivery</i></span><b>$120</b></li>
+         <li><span>Monthly reporting dashboard<i>6-day delivery</i></span><b>$280</b></li>
+         <li><span>Full automation<i>12-day delivery</i></span><b>$480</b></li>
+       </ul>
+       <a class="hc-link" href="#packages">Package details</a>
+     </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Who it's for</div>
+        <h2>Who is this for?</h2>
+        <p>Businesses of 5 to 50 people whose files and sales sit in Excel, and who need a report to read instead of one to assemble.</p>
+      </div>
+      <ul class="chips">
+        <li>Clinics</li>
+        <li>Showrooms</li>
+        <li>Restaurants</li>
+        <li>Distributors</li>
+        <li>Accounting firms</li>
+        <li>Online stores</li>
+        <li>Exporters</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">The problem</div>
+        <h2>The problem I solve</h2>
+      </div>
+      <div class="grid">
+        <div class="problem">
+          <span class="n">1</span>
+          <p>Every month someone loses two days collecting files from three different sources.</p>
+        </div>
+        <div class="problem">
+          <span class="n">2</span>
+          <p>The same number comes out different in every sheet.</p>
+        </div>
+        <div class="problem">
+          <span class="n">3</span>
+          <p>There is no single report that shows what is making money and what is losing it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Packages</div>
+        <h2>Three packages, fixed price</h2>
+        <p>The price is written down before I start, and it is not billed by the hour. If the scope is too big, we cut the scope, not the price.</p>
+      </div>
+
+      <div class="pkgs">
+        <article class="pkg pkg--start">
+          <span class="tag">Start here</span>
+          <h3>Clean file + report</h3>
+          <div class="price"><span class="num">120</span><span class="cur">USD</span></div>
+          <div class="days">3-day delivery</div>
+          <ul>
+            <li>Cleanup of one Excel or CSV file up to 5,000 rows: duplicates, dates, numbers, blank cells, inconsistent columns.</li>
+            <li>A summary sheet with five core numbers: total, count, highest and lowest, and the split by month or branch.</li>
+            <li>A one-page report: what was wrong, what I fixed, and what needs a decision from you.</li>
+            <li>Two free revisions within the same scope.</li>
+          </ul>
+          <p class="for">Who it's for: a business sitting on a big file it cannot read, or getting numbers ready for an accountant or a bank.</p>
+          <a class="btn btn-primary" href="https://wa.me/201285720368?text=Hello%20Eslam%2C%20I%27d%20like%20to%20start%20with%20the%20clean%20file%20%2B%20report%20package.">Order this package</a>
+        </article>
+
+        <article class="pkg">
+          <h3>Monthly reporting dashboard</h3>
+          <div class="price"><span class="num">280</span><span class="cur">USD</span></div>
+          <div class="days">6-day delivery</div>
+          <ul>
+            <li>Everything in the first package.</li>
+            <li>A dashboard in Excel or Google Sheets with filters (month, branch, product), charts and KPIs.</li>
+            <li>A monthly refresh template: drop in the new month's file and the report comes out.</li>
+            <li>A 45-minute training call and a 5-minute walkthrough video.</li>
+          </ul>
+          <p class="for">Who it's for: a business that rebuilds the same report every month by hand and a calculator.</p>
+          <a class="btn btn-ghost" href="https://wa.me/201285720368?text=Hello%20Eslam%2C%20I%27d%20like%20to%20know%20more%20about%20the%20monthly%20reporting%20dashboard%20package.">Ask about this package</a>
+        </article>
+
+        <article class="pkg">
+          <h3>Full automation</h3>
+          <div class="price"><span class="num">480</span><span class="cur">USD</span></div>
+          <div class="days">12-day delivery</div>
+          <ul>
+            <li>A Python script that reads your export files and produces the final report automatically.</li>
+            <li>One-file run, a README in Arabic, and comments in the code.</li>
+            <li>The code itself, plus 30 days of support for run-time errors.</li>
+            <li>Condition: the input files keep a fixed format and there are no hidden business rules.</li>
+          </ul>
+          <p class="for">Who it's for: a business that collects five files a week from five sources and loses a day putting them together.</p>
+          <a class="btn btn-ghost" href="https://wa.me/201285720368?text=Hello%20Eslam%2C%20I%27d%20like%20to%20know%20more%20about%20the%20full%20automation%20package.">Ask about this package</a>
+        </article>
+      </div>
+
+      <p class="excluded"><strong>Not included in any package:</strong> website design, Power BI, SQL, ERP or API integrations, and manual data entry. If a client needs any of these, it is separate work at a separate price.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">How it works</div>
+        <h2>How we work</h2>
+      </div>
+      <ol class="steps">
+        <li><p>You send me a sample file (no sensitive data).</p></li>
+        <li><p>I reply within 24 hours with a plan, a scope and a fixed price.</p></li>
+        <li><p>You pay 50% up front, the rest on delivery.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="guarantee">
+        <h3>The guarantee</h3>
+        <p>Two free revisions in every package. And if the work is not a fit before I start, the deposit is refunded in full.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Questions</div>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <details open>
+        <summary>Where does my data go?</summary>
+        <p>I work on a copy of the file, and nothing is shared with any third party. I can delete the files after delivery if you ask.</p>
+      </details>
+      <details>
+        <summary>Do you work in Google Sheets?</summary>
+        <p>Yes, Excel and Google Sheets both.</p>
+      </details>
+      <details>
+        <summary>I'm not sure what I need.</summary>
+        <p>Send the file and I'll tell you which package fits. If you don't need the work, I'll say so straight away.</p>
+      </details>
+      <details>
+        <summary>When is delivery?</summary>
+        <p>The timelines above start from the moment I receive the complete file, not the day we agree.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Contact</h2>
+        <p>Send the file or ask a question. I usually reply the same day.</p>
+        <div class="lines">
+          <a class="big" href="tel:+201285720368"><span class="label">WhatsApp / phone</span><span class="value">+20 128 572 0368</span></a>
+          <a class="big" href="mailto:islamelashry2001@gmail.com"><span class="label">Email</span><span class="value">islamelashry2001@gmail.com</span></a>
+        </div>
+        <div class="meta">
+          <span>Mit Ghamr, Dakahlia, Egypt</span>
+          <span>Working remotely with clients across Egypt and the Gulf</span>
+          <span>Same-day reply, usually</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Eslam Elashry, Excel cleanup, reports and dashboards for small businesses.</p>
+    <p>Prices in US dollars. Payment through Mostaql or bank transfer. This page is updated if prices change.</p>
+  </div>
+</footer>
+
+<div class="mobilebar" aria-label="Quick contact">
+  <a class="btn btn-primary" href="https://wa.me/201285720368?text=Hello%20Eslam%2C%20I%20saw%20the%20page%20and%20I%27d%20like%20to%20know%20which%20package%20fits%20my%20files.">WhatsApp</a>
+  <a class="btn btn-ghost" href="tel:+201285720368">Call</a>
+</div>
+
+</body>
+</html>
